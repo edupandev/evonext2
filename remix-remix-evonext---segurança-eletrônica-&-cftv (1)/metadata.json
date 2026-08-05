@@ -1,0 +1,8 @@
+{
+  "name": "EVONEXT - Segurança Eletrônica & CFTV",
+  "description": "Landing Page institucional para a EVONEXT, especialista em instalação, manutenção e monitoramento de câmeras de segurança (CFTV) para empresas, condomínios e residências.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
